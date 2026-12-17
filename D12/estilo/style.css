@@ -1,0 +1,130 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+:root{
+    --fonte1: "Black Ops One", system-ui;
+    --fonte2: "Orbitron", sans-serif;
+    --fonte-padrao: Arial, Helvetica, sans-serif;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+html, body{
+    background-color: rgba(0, 128, 0, 0.459);  
+    min-height: 100vh; 
+    font-family: var(--fonte1);   
+}
+
+header{
+    background-color: rgba(0, 128, 0, 0.459);
+    color: white;
+    text-align: center;
+}
+
+header > h1{
+    padding-top: 50px;
+    font-variant: small-caps;
+    font-family: var(--fonte2);
+    font-size: 1.5em
+}
+
+header > p{
+    padding-bottom: 50px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+section.normal{
+    background-color: white;
+    color: black;
+}
+
+section.imagem{
+    background-color: rgba(0, 0, 0, 0.377);
+    color: white;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.432);
+    background-attachment: fixed;
+
+}
+
+section > p{
+    padding-bottom: 1em;
+}
+
+section.imagem > p{
+    width: 400px;
+    background-color: rgba(0, 0, 0, 0.384);
+    text-shadow: 1px 1px 0px black;
+}
+
+
+section{
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+    line-height: 2em;
+    padding-left: 30px;
+    font-family: var(--fonte-padrao);
+}
+
+section#img01{
+    background-image: url("../imagens/cidade.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+section#img02{
+    background-image: url("../imagens/estrada.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+section#img03{
+    background-image: url("../imagens/mar.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+section#img04{
+    background-image: url("../imagens/neve.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+section#img05{
+    background-image: url("../imagens/plantas.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+section#img06{
+    background-image: url("../imagens/praia.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+section#img07{
+    background-image: url("../imagens/cidade.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+footer{
+    background-color: yellowgreen;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
