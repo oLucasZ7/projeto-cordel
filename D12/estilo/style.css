@@ -15,14 +15,13 @@
     padding: 0px;
 }
 
-html, body{
-    background-color: rgba(0, 128, 0, 0.459);  
+html, body{ 
     min-height: 100vh; 
     font-family: var(--fonte1);   
 }
 
 header{
-    background-color: rgba(0, 128, 0, 0.459);
+    background-color: yellowgreen;
     color: white;
     text-align: center;
 }
